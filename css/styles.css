@@ -1,0 +1,192 @@
+
+* {
+    border: 0;
+    padding: 0;
+  box-sizing: border-box;
+  
+}
+
+
+.encabezado{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    
+
+
+    nav{
+
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 25px;
+        
+        
+    }
+
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+
+}
+
+
+
+
+
+
+.submenu{
+     display: none;
+}
+
+
+ hvover.submenu{
+            display: ;
+            
+            
+        }
+
+
+.noticias{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4); 
+    box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4);
+    width: 1100px;
+    margin-left: 120px;
+    margin-bottom: 20px;
+    padding: 20px;
+
+    text-align: center;
+    justify-content: center;
+
+    .button-novedades{
+        padding: 10px;
+        background-color: rgb(67, 67, 179);
+        border-radius: 10px;
+        border: none;
+        
+        color: white;
+    }
+    
+}
+
+.articulos-cat{
+    display: flex;
+    justify-content: space-around;
+   -webkit-box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4); 
+    box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4);
+    justify-content: space-around;
+    
+    
+    height: 220px;
+
+    width: 1100px;
+    margin-left: 120px;
+
+    margin-bottom: 8px;
+
+    
+    
+
+    div{
+
+        
+        background-color: white;
+        padding: 30px;
+        margin-bottom: 2%;
+        margin-top: 2%;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+
+        img{
+            height: 120px;
+            width: 200px;
+        }
+
+
+    }
+
+}
+
+.top-ventas{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    width: 1100px;
+    margin-left: 120px;
+    
+
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 2%;
+    margin-top: 2%;
+
+    gap: 40px;
+
+    article{
+        justify-content: center;
+        text-align: center;
+
+        
+
+        -webkit-box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4); 
+        box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.4);
+
+
+    }
+
+    .añadir-carrito{
+        padding: 10px;
+        background-color: rgba(0, 0, 0, 0.185);
+        border-radius: 10px;
+        border: none;
+        margin-bottom: 15px;
+        width: 300px;
+        
+        
+    }
+
+}
+
+h2{
+       text-align: center;
+       font-family: Arial, Helvetica, sans-serif; 
+    }
+
+
+.pie-pagina{
+
+    display: flex;
+    background-color: rgb(27, 24, 24);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-between;
+
+    div{
+        display: block;
+
+        align-items: center;
+        text-align: start;
+        
+        
+
+        height: 300px;
+        width: 200px;
+
+    }
+
+    a{
+      text-decoration: none;
+      color: gray;  
+      padding-bottom: 50px;
+      
+    }
+
+
+}
+
